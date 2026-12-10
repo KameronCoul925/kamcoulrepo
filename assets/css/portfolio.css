@@ -1,0 +1,28 @@
+:root { --portfolio-green:#28634d; --portfolio-ink:#26332e; --portfolio-muted:#66736d; --portfolio-paper:#f5f7f5; }
+body { color:var(--portfolio-ink); }
+#mainNav .navbar-brand { font-size: .95rem; }
+.portfolio-intro { padding:3rem 0 2rem; }
+.eyebrow { color:var(--portfolio-green); text-transform:uppercase; letter-spacing:.12em; font-size:.78rem; font-weight:700; }
+.project-card { height:100%; border:1px solid #e2e8e3; border-radius:10px; overflow:hidden; background:#fff; transition:transform .18s ease, box-shadow .18s ease; }
+.project-card:hover { transform:translateY(-3px); box-shadow:0 12px 28px rgba(25,55,39,.09); }
+.project-card img { width:100%; height:210px; object-fit:cover; background:var(--portfolio-paper); }
+.project-card-body { padding:1.35rem; }
+.project-card h2 { font-size:1.35rem; line-height:1.35; margin:.35rem 0 .6rem; }
+.project-card p { color:var(--portfolio-muted); }
+.project-link,.portfolio-button { display:inline-block; color:#fff!important; background:var(--portfolio-green); border-radius:5px; padding:.65rem 1rem; text-decoration:none; font-weight:600; }
+.project-link:hover,.portfolio-button:hover { background:#194b38; }
+.skill-chip { display:inline-block; background:#e8f0eb; color:#24523e; padding:.4rem .7rem; border-radius:4px; margin:.2rem; font-size:.88rem; }
+.skills-panel { background:var(--portfolio-paper); border-radius:10px; padding:1.7rem; margin:2.5rem 0; }
+.project-hero { background:linear-gradient(120deg,#1e4938,#47755f); color:#fff; padding:5rem 0 4rem; }
+.project-hero h1 { color:#fff; font-size:clamp(2rem,5vw,3.4rem); }
+.project-hero .subheading { color:#e5eee8; }
+.project-content { padding:2.5rem 0 4rem; }
+.project-content h2 { margin-top:2.3rem; font-size:1.65rem; }
+.project-content p,.project-content li { line-height:1.8; }
+.map-figure { margin:1.5rem 0 2rem; }
+.map-figure img { display:block; width:100%; height:auto; border:1px solid #dce3de; border-radius:6px; }
+.map-figure figcaption { color:var(--portfolio-muted); font-size:.9rem; margin-top:.55rem; }
+.skill-list { display:flex; flex-wrap:wrap; gap:.45rem; padding:0; list-style:none; }
+.skill-list li { background:#e8f0eb; color:#24523e; border-radius:4px; padding:.45rem .7rem; font-size:.9rem; }
+.result-callout { border-left:4px solid var(--portfolio-green); background:var(--portfolio-paper); padding:1rem 1.2rem; margin:1.5rem 0; }
+@media(max-width:767px){ .project-card img{height:190px;} .project-hero{padding:3.5rem 0 3rem;} }
